@@ -1,0 +1,222 @@
+.container1{
+    height: 60px;
+    background-color: darkslategray;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+.nav1{
+    width: 100px;
+    height: 30px;
+}
+.nav2{
+    font-size: 18px;
+    color: white;
+    font-family: "2  Baran";
+}
+.nav3{
+    font-size: 20px;
+    font-family: "2  Bardiya";
+    color: white;
+    width: 180px;
+    height:45px;
+    margin: 35px;
+
+}
+.container2{
+    background-color: rgba(236, 236, 236, 0.96);
+    width: 100%;
+    height: 100%;
+    display: grid;
+    grid-template-columns:repeat(3,1fr) ;
+    grid-template-rows:repeat(2,250px) ;
+    gap: 20px;
+    justify-content: space-around;
+
+}
+.header1{
+    border-radius: 20px;
+    grid-column:1/2 ;
+    grid-row: 1/2;
+    margin: 10px;
+
+}
+.header2{  border-radius: 20px;
+    grid-column:3/4 ;
+    grid-row: 1/2;
+
+}
+.header3{  border-radius: 20px;
+    grid-column: 2/3;
+    grid-row: 1/3;
+    padding: 10px;
+}
+.header4{
+    border-radius: 20px;
+    grid-column: 3/4;
+grid-row: 2/3;
+
+}
+.header5{  border-radius: 20px;
+    grid-column: 1/2;
+    grid-row: 2/3;
+    margin: 10px;
+}
+.logo1{
+    color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size:18px;
+    margin: 22px;
+}
+.container3{
+display: flex;
+    gap: 20px;
+    width: 100%;
+    border-radius: 15px;
+    margin: 10px;
+}
+h1{
+    color: rgba(9, 39, 79, 0.95);
+    font-size: 27px;
+    font-style: initial;
+    font-weight: unset;
+    margin: 10px;
+}
+.p1{
+color: rgba(138, 137, 137, 0.93);
+    font-size:18px;
+    font-weight: unset;
+    margin: 10px;
+}
+.a1{
+    font-size: 20px;
+    color: rgba(20, 3, 70, 0.79);
+}
+.main4{
+  border-radius: 10px;
+    color: rgba(20, 3, 70, 0.79);
+    font-size: 15px;
+    background-color: white;
+    text-decoration: none;
+    border: 2px solid black;
+}
+.container4{
+    width: 100%;
+    background-color: rgba(236, 236, 236, 0.96);
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+
+}
+.img1{
+    width: 300px;
+    height: 210px;
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    margin: 30px;
+}
+.h2{
+    margin: 30px;
+    font-size: 20px;
+    color: rgba(0, 15, 52, 0.73);
+    font-weight: lighter;
+}
+.p2{
+    color: rgba(138, 137, 137, 0.93);
+    margin: 30px;
+    font-size: 18px;
+    font-weight: lighter;
+}
+.a2{
+    margin: 30px;
+    border-radius: 10px;
+    color: rgba(0, 15, 52, 0.73);
+    font-weight: lighter;
+    font-size: 18px;
+}
+.container5{
+    display: flex;
+    gap: 15px;
+    width: 100%;
+    border-radius: 15px;
+align-items: center;
+}
+.container6{
+     display: grid;
+    grid-template-columns: repeat(3,1fr);
+     grid-template-rows: repeat(6,325px);
+     justify-content: space-evenly;
+    gap: 10px;
+     margin:100px;
+
+}
+.grid4{
+    width: 50px;
+    height: 50px;
+    font-family: "2  Baran";
+    border-radius: 50%;
+}
+h2{
+    font-size: 18px;
+    color: rgba(47, 3, 100, 0.62);
+}
+.pg{
+   color: #706767;
+}
+
+.grid{
+    width:410px;
+    height: 270px;
+    border-radius: 15px;
+}
+p{
+    font-family: "2  Mitra";
+color: #545454;
+}
+a{
+color: #042042;
+}
+
+.logo11{
+    background-color: #e7e7e7;
+    color: black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size:18px;
+    margin: 3px;
+}
+
+.container8{
+    background-color: #03394d;
+   display: flex;
+    justify-content: space-around;
+    align-items:center;
+    gap: 15px;
+
+}
+.p3{
+    color: #ffffff;
+    font-size: 18px;
+    font-family: "2  Mitra";
+}
+.p4{
+    color: darkgray;
+    font-size: 14px;
+}
+
+.container9{
+    background-color: #03394d;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  padding: 60px;
+}
+.p3{
+    color: white;
+}
+
+
